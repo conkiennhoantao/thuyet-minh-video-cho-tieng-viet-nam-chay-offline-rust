@@ -1,4 +1,4 @@
-# thuy-t-minh-ti-ng-vi-t-nam-cho-video
+# thuyet-minh-video-cho-tieng-viet-nam-chay-offline-rust
 # Thuyết minh phim
 
 Ứng dụng Windows viết bằng Rust, tạo thuyết minh tiếng Việt cho phim tiếng Anh hoặc tiếng Nhật.
